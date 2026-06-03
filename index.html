@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SMT Enerji | Exhibition Contact Form</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="card">
+      <img src="logo.png" alt="SMT Enerji Solar Mounting Systems" class="logo" />
+      <p class="eyebrow">Exhibition Contact Form</p>
+      <h1>Connect With Us</h1>
+      <p class="subtitle">Please fill out the form so our team can contact you after the exhibition.</p>
+
+      <form id="leadForm">
+        <label>
+          Company Name <span>*</span>
+          <input type="text" name="companyName" placeholder="Your company name" required />
+        </label>
+
+        <label>
+          Full Name <span>*</span>
+          <input type="text" name="fullName" placeholder="Your full name" required />
+        </label>
+
+        <label>
+          Email Address <span>*</span>
+          <input type="email" name="email" placeholder="name@company.com" required />
+        </label>
+
+        <label>
+          Phone Number <small>(optional)</small>
+          <input type="tel" name="phone" placeholder="..." />
+        </label>
+
+        <label>
+          Reason for Visit <span>*</span>
+          <select name="reason" required>
+            <option value="" selected disabled>Select a reason</option>
+            <option>Request a Quotation</option>
+            <option>Introduction / Meeting</option>
+            <option>Business Visit</option>
+            <option>Partnership / Collaboration</option>
+          </select>
+        </label>
+
+        <label>
+          Additional Notes <small>(optional)</small>
+          <textarea name="notes" rows="4" placeholder="Write a short note..."></textarea>
+        </label>
+
+        <button type="submit" id="submitBtn">Submit Information</button>
+        <p id="formMessage" class="message"></p>
+      </form>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
